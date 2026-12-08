@@ -39,6 +39,3 @@ I believe good technology goes beyond functionality — it should solve a proble
 
 *Driven by curiosity, guided by problem-solving, and motivated by the possibilities of technology.*
 
----
-
-*Driven by curiosity, guided by problem-solving, and motivated by the possibilities of technology.*
